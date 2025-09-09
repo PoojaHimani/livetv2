@@ -221,7 +221,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'cnbc',
         startTime: now.subtract(const Duration(minutes: 40)),
         endTime: now.add(const Duration(minutes: 20)),
-        duration: const Duration(hours: 1),
+        durationSeconds: 3600, // 1 hour
         videoUrl: 'assets/videos/sample10.mp4',
         videoType: VideoType.mp4,
       ),
@@ -231,7 +231,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'cnbc',
         startTime: now.add(const Duration(minutes: 20)),
         endTime: now.add(const Duration(minutes: 80)),
-        duration: const Duration(hours: 1),
+        durationSeconds: 3600, // 1 hour
         videoUrl: 'assets/videos/sample11.mp4',
         videoType: VideoType.mp4,
       ),
@@ -242,7 +242,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'hbo',
         startTime: now.subtract(const Duration(minutes: 30)),
         endTime: now.add(const Duration(minutes: 120)),
-        duration: const Duration(minutes: 150),
+        durationSeconds: 9000, // 150 minutes
         videoUrl: 'assets/videos/sample12.mp4',
         videoType: VideoType.mp4,
         isNew: true,
@@ -253,7 +253,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'netflix',
         startTime: now.add(const Duration(minutes: 120)),
         endTime: now.add(const Duration(minutes: 270)),
-        duration: const Duration(minutes: 150),
+        durationSeconds: 9000, // 150 minutes
         videoUrl: 'assets/videos/sample13.mp4',
         videoType: VideoType.mp4,
       ),
@@ -263,7 +263,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'disney',
         startTime: now.subtract(const Duration(minutes: 15)),
         endTime: now.add(const Duration(minutes: 90)),
-        duration: const Duration(minutes: 105),
+        durationSeconds: 6300, // 105 minutes
         videoUrl: 'assets/videos/sample14.mp4',
         videoType: VideoType.mp4,
       ),
@@ -274,7 +274,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'cartoon_network',
         startTime: now.subtract(const Duration(minutes: 10)),
         endTime: now.add(const Duration(minutes: 20)),
-        duration: const Duration(minutes: 30),
+        durationSeconds: 1800, // 30 minutes
         videoUrl: 'assets/videos/sample15.mp4',
         videoType: VideoType.mp4,
       ),
@@ -284,7 +284,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'nickelodeon',
         startTime: now.subtract(const Duration(minutes: 5)),
         endTime: now.add(const Duration(minutes: 25)),
-        duration: const Duration(minutes: 30),
+        durationSeconds: 1800, // 30 minutes
         videoUrl: 'assets/videos/sample16.mp4',
         videoType: VideoType.mp4,
       ),
@@ -294,7 +294,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'disney_junior',
         startTime: now.subtract(const Duration(minutes: 8)),
         endTime: now.add(const Duration(minutes: 22)),
-        duration: const Duration(minutes: 30),
+        durationSeconds: 1800, // 30 minutes
         videoUrl: 'assets/videos/sample17.mp4',
         videoType: VideoType.mp4,
       ),
@@ -305,7 +305,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'hbo',
         startTime: now.add(const Duration(minutes: 150)),
         endTime: now.add(const Duration(minutes: 330)),
-        duration: const Duration(minutes: 180),
+        durationSeconds: 10800, // 180 minutes
         videoUrl: 'assets/videos/sample18.mp4',
         videoType: VideoType.mp4,
         isNew: true,
@@ -316,7 +316,7 @@ class _HomePageState extends State<HomePage> {
         channelId: 'disney',
         startTime: now.add(const Duration(minutes: 105)),
         endTime: now.add(const Duration(minutes: 210)),
-        duration: const Duration(minutes: 105),
+        durationSeconds: 6300, // 105 minutes
         videoUrl: 'assets/videos/sample19.mp4',
         videoType: VideoType.mp4,
       ),
@@ -358,7 +358,7 @@ class _HomePageState extends State<HomePage> {
                 channelId: 'test_channel',
                 startTime: DateTime.now(),
                 endTime: DateTime.now().add(const Duration(hours: 1)),
-                durationSeconds: 3600, // 1 hour
+                durationSeconds: 3600, // 1 hour in seconds
                 videoUrl: 'https://example.com/test.mp4',
                 videoType: VideoType.mp4,
               );
@@ -711,7 +711,7 @@ class _HomePageState extends State<HomePage> {
       channelId: channelId,
       startTime: startTime,
       endTime: endTime,
-      duration: const Duration(minutes: 30),
+      durationSeconds: 1800, // 30 minutes in seconds
       videoUrl: _getDefaultVideoUrl(channelId),
       videoType: VideoType.mp4,
     );
